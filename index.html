@@ -227,6 +227,18 @@ footer{padding:34px 20px calc(40px + env(safe-area-inset-bottom));text-align:cen
   .js .reveal{opacity:1;transform:none;transition:none}
   .scroll-hint{animation:none}
 }
+@media (max-width:400px){
+  .wrap{padding:6px 12px 60px}
+  .tl-item{grid-template-columns:40px 12px minmax(0,1fr);column-gap:8px}
+  .tl-time b{font-size:13px}
+  .tl-card{padding:13px 12px 12px}
+  .card-title{font-size:16.5px}
+  .place-name{font-size:14px}
+  .map-btn{padding:8px 9px}
+  .hourly{gap:5px}
+  .hour{padding:9px 2px 8px}
+  .hero{padding-left:16px;padding-right:16px}
+}
 @media (min-width:480px){
   .photo img{height:220px}
   .tl-item{grid-template-columns:52px 14px minmax(0,1fr);column-gap:12px}
